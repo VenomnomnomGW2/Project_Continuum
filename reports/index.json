@@ -9,6 +9,35 @@
   },
   "entries": [
     {
+      "id": "20261128-203034-bc2f",
+      "title": "Venomnomnóm",
+      "commanders": [
+        "Venomnomnóm"
+      ],
+      "guild": {
+        "id": "DFC4F4C1-99CD-EE11-81B7-C3B1C0E42B51",
+        "name": "The Upper Echelons",
+        "tag": "KEKW"
+      },
+      "dateStart": "2026-11-28T19:30:34.000Z",
+      "dateEnd": "2026-11-28T20:30:36.074Z",
+      "dateLabel": "28.11.2026, 20:30:34 - 28.11.2026, 21:30:36",
+      "url": "https://venomnomnomgw2.github.io/Project_Continuum/?report=20261128-203034-bc2f",
+      "publishedBy": "VenomnomnomGW2",
+      "summary": {
+        "borderlandsPct": 0,
+        "mapSlices": [
+          {
+            "name": "World vs World",
+            "value": 19,
+            "color": "#64748b"
+          }
+        ],
+        "avgSquadSize": 29,
+        "avgEnemySize": 39
+      }
+    },
+    {
       "id": "20261127-213411-s3j1",
       "title": "Venomnomnóm",
       "commanders": [
