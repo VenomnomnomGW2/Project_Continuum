@@ -9,6 +9,35 @@
   },
   "entries": [
     {
+      "id": "20261201-205507-pb9l",
+      "title": "Venomnomnóm",
+      "commanders": [
+        "Venomnomnóm"
+      ],
+      "guild": {
+        "id": "60C1E029-6D92-F111-BB0A-02C03D08B4F1",
+        "name": "Project Continuum",
+        "tag": "Flux"
+      },
+      "dateStart": "2026-12-01T19:55:07.000Z",
+      "dateEnd": "2026-12-01T20:51:13.671Z",
+      "dateLabel": "1.12.2026, 20:55:07 - 1.12.2026, 21:51:13",
+      "url": "https://venomnomnomgw2.github.io/Project_Continuum/?report=20261201-205507-pb9l",
+      "publishedBy": "VenomnomnomGW2",
+      "summary": {
+        "borderlandsPct": 0,
+        "mapSlices": [
+          {
+            "name": "World vs World",
+            "value": 30,
+            "color": "#64748b"
+          }
+        ],
+        "avgSquadSize": 29,
+        "avgEnemySize": 43
+      }
+    },
+    {
       "id": "20261130-211239-8o2i",
       "title": "Jëlby",
       "commanders": [
